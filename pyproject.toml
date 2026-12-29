@@ -9,7 +9,9 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "imbalanced-learn>=0.14.2",
     "jupyter>=1.1.1",
+    "lightgbm>=4.7.0",
     "matplotlib>=3.11.2",
     "mlflow>=3.18.0",
     "numpy>=2.5.5",
@@ -17,11 +19,14 @@ dependencies = [
     "python-dotenv>=1.1.0",
     "scikit-learn>=1.9.1",
     "seaborn>=0.13.2",
+    "xgboost>=3.5.0",
 ]
-
-[project.scripts]
-credit-scoring-prediction = "credit_scoring_prediction:main"
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]

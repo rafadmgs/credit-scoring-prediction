@@ -34,3 +34,4 @@ mlflow.db
 
 # IDE
 .vscode/
+.venv_backup/
